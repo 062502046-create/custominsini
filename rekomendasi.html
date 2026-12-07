@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Outfit — CUSTOMINSINI Surakarta Custom Apparel</title>
+    <link rel="icon" href="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36-150x150.jpeg" sizes="32x32">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Syne"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FFFDF9] text-slate-700 antialiased selection:bg-rose-200 selection:text-rose-900">
+
+    <!-- Soft Pastel Announcement Bar -->
+    <div class="bg-gradient-to-r from-rose-200 via-amber-100 to-violet-200 text-slate-800 text-xs py-2.5 px-4 border-b border-rose-200/60">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <p class="font-medium tracking-wide">🌷 Kode Voucher Baru: <span class="bg-white/80 text-rose-600 font-extrabold px-2 py-0.5 rounded-full">CUSTOMBARU10</span> — Diskon Rp 10.000 Tanpa Minimal Order!</p>
+            <a href="promo.html" class="text-rose-600 font-extrabold hover:text-rose-800 transition">Klaim Voucher &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Glassmorphism Navbar -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full overflow-hidden ring-2 ring-rose-200 shadow-xs shrink-0">
+                        <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-full h-full object-cover scale-110 group-hover:scale-125 transition">
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-extrabold tracking-[0.22em] text-rose-500 uppercase">SURAKARTA STUDIO</span>
+                        <span class="font-display text-lg font-extrabold text-slate-800 tracking-tight leading-none">CUSTOMINSINI</span>
+                    </div>
+                </a>
+
+                <nav aria-label="Header menu" class="hidden lg:flex items-center space-x-7">
+                    <a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Home</a>
+                    <a href="about.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">About Us</a>
+                    <a href="katalog.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Katalog</a>
+                    <a href="rekomendasi.html" class="text-sm font-bold text-rose-500">Rekomendasi</a>
+                    <a href="promo.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Promo</a>
+                    <a href="artikel.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Artikel</a>
+                    <a href="kontak.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Kontak Kami</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="katalog.html" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-rose-400 to-orange-400 hover:from-rose-500 hover:to-orange-500 text-white text-xs font-extrabold uppercase tracking-wider px-5 py-3 rounded-full shadow-md shadow-rose-200 transition">
+                        Mulai Belanja &rarr;
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-rose-50" aria-label="Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-rose-100 px-4 pt-2 pb-4 space-y-1">
+            <a href="index.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Home</a>
+            <a href="about.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">About Us</a>
+            <a href="katalog.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Katalog</a>
+            <a href="rekomendasi.html" class="block px-3 py-2 rounded-xl text-sm font-bold text-rose-500 bg-rose-50">Rekomendasi</a>
+            <a href="promo.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Promo</a>
+            <a href="artikel.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Artikel</a>
+            <a href="kontak.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Kontak Kami</a>
+        </div>
+    </header>
+
+    <!-- Soft Pastel Page Header -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-rose-50 via-amber-50/70 to-violet-100/70 py-16 border-b border-rose-100">
+        <div class="absolute -top-16 -right-16 w-72 h-72 bg-violet-200/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-16 left-10 w-72 h-72 bg-rose-200/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
+            <span class="inline-block bg-white/80 border border-rose-200 text-rose-500 text-xs font-extrabold uppercase tracking-[0.2em] px-4 py-1.5 rounded-full">Style Curations</span>
+            <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-slate-800 leading-tight">
+                Rekomendasi <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-violet-500">Mix &amp; Match</span> Custom Outfit
+            </h1>
+            <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+                Bingung memilih setelan yang pas untuk ngampus, hangout, atau seragam acara? Klik paket kombinasi favoritmu di bawah untuk langsung masuk ke keranjang belanja!
+            </p>
+        </div>
+    </section>
+
+    <!-- Curated Outfit Bundles -->
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Set 1: Streetwear Casual Oversize -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-[2.5rem] border border-rose-100 shadow-lg shadow-rose-100/40">
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-violet-50/80 p-4 rounded-2xl border border-violet-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Kaos Custom Oversize.jfif" data-base="foto katalog/Kaos Custom Oversize" onerror="fallbackImg(this)" alt="Kaos Custom Oversize" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-violet-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Kaos Oversize</span>
+                </div>
+                <div class="bg-emerald-50/80 p-4 rounded-2xl border border-emerald-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Celana joger.jpg" data-base="foto katalog/Celana joger" onerror="fallbackImg(this)" alt="Celana Jogger" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-emerald-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Celana Jogger</span>
+                </div>
+            </div>
+            <div class="lg:col-span-7 space-y-4 lg:pl-4">
+                <span class="inline-block bg-rose-50 border border-rose-200/70 text-rose-500 text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">01 • Setelan Paling Populer</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-800">Streetwear Casual Oversize Set</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Paduan <strong>Kaos Custom Oversize</strong> (Cotton Combed 24s potongan drop-shoulder) dengan <strong>Celana Jogger Sablon</strong> (Baby Terry lembut). Nyaman dipakai seharian untuk ngopi, jalan sore, maupun kegiatan kreatif.
+                </p>
+                <div class="bg-[#FFFDF9] p-4 rounded-2xl border border-rose-100 flex flex-wrap gap-4 items-center justify-between">
+                    <div>
+                        <span class="text-xs text-slate-500 font-medium">Total Paket (2 Produk):</span>
+                        <p class="font-display font-extrabold text-2xl text-rose-500">Rp 190.000 <span class="text-xs font-sans font-semibold text-slate-400">(Rp 75rb + Rp 115rb)</span></p>
+                    </div>
+                    <button onclick="addBundleToCart(1)" class="bg-gradient-to-r from-rose-400 to-orange-400 hover:from-rose-500 hover:to-orange-500 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-md shadow-rose-200 transition">
+                        + Masukkan Paket ke Keranjang
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Set 2: Cozy Hoodie & Cap -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-[2.5rem] border border-violet-100 shadow-lg shadow-violet-100/40">
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-violet-50/80 p-4 rounded-2xl border border-violet-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Hoodie custom.jpg" data-base="foto katalog/Hoodie custom" onerror="fallbackImg(this)" alt="Hoodie Sablon Custom" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-violet-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Hoodie Fleece</span>
+                </div>
+                <div class="bg-rose-50/80 p-4 rounded-2xl border border-rose-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Topi.jpg" data-base="foto katalog/Topi" onerror="fallbackImg(this)" alt="Topi Custom" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-rose-500 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Topi Custom</span>
+                </div>
+            </div>
+            <div class="lg:col-span-7 space-y-4 lg:pl-4">
+                <span class="inline-block bg-violet-50 border border-violet-200/70 text-violet-600 text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">02 • Cozy &amp; Aesthetic Layering</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-800">Hype Hoodie &amp; Custom Cap Set</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Kombinasi <strong>Hoodie Sablon Custom</strong> berbahan Cotton Fleece tebal dengan <strong>Topi Custom Sablon DTF</strong>. Pas untuk cuaca dingin, riding malam di Solo, atau tampil effortless saat bepergian.
+                </p>
+                <div class="bg-[#FFFDF9] p-4 rounded-2xl border border-violet-100 flex flex-wrap gap-4 items-center justify-between">
+                    <div>
+                        <span class="text-xs text-slate-500 font-medium">Total Paket (2 Produk):</span>
+                        <p class="font-display font-extrabold text-2xl text-violet-600">Rp 188.000 <span class="text-xs font-sans font-semibold text-slate-400">(Rp 150rb + Rp 38rb)</span></p>
+                    </div>
+                    <button onclick="addBundleToCart(2)" class="bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:from-violet-600 hover:to-fuchsia-600 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-md shadow-violet-200 transition">
+                        + Masukkan Paket ke Keranjang
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Set 3: Campus & Daily Creative -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-[2.5rem] border border-amber-100 shadow-lg shadow-amber-100/40">
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-rose-50/80 p-4 rounded-2xl border border-rose-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/kaos personal.jpg" data-base="foto katalog/kaos personal" onerror="fallbackImg(this)" alt="Kaos Custom Personal" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-rose-500 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Kaos Personal</span>
+                </div>
+                <div class="bg-amber-50/80 p-4 rounded-2xl border border-amber-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Totebag custom.jpg" data-base="foto katalog/Totebag custom" onerror="fallbackImg(this)" alt="Totebag Kanvas" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-amber-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Totebag Kanvas</span>
+                </div>
+            </div>
+            <div class="lg:col-span-7 space-y-4 lg:pl-4">
+                <span class="inline-block bg-amber-50 border border-amber-200/70 text-amber-600 text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">03 • Favorit Mahasiswa Solo</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-800">Campus Daily &amp; Totebag Set</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Perpaduan <strong>Kaos Custom Personal</strong> (Cotton Combed 30s adem) dengan <strong>Totebag Kanvas Sablon</strong> beresleting yang muat laptop 14 inci &amp; buku catatan. Desain keduanya bisa dibuat senada!
+                </p>
+                <div class="bg-[#FFFDF9] p-4 rounded-2xl border border-amber-100 flex flex-wrap gap-4 items-center justify-between">
+                    <div>
+                        <span class="text-xs text-slate-500 font-medium">Total Paket (2 Produk):</span>
+                        <p class="font-display font-extrabold text-2xl text-amber-600">Rp 100.000 <span class="text-xs font-sans font-semibold text-slate-400">(Rp 65rb + Rp 35rb)</span></p>
+                    </div>
+                    <button onclick="addBundleToCart(3)" class="bg-gradient-to-r from-amber-400 to-orange-400 hover:from-amber-500 hover:to-orange-500 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-md shadow-amber-200 transition">
+                        + Masukkan Paket ke Keranjang
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Set 4: Community & Event Squad -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-[2.5rem] border border-sky-100 shadow-lg shadow-sky-100/40">
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-amber-50/80 p-4 rounded-2xl border border-amber-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Kaos komunitas & event.jfif" data-base="foto katalog/Kaos komunitas & event" onerror="fallbackImg(this)" alt="Kaos Komunitas" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-amber-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Kaos Komunitas</span>
+                </div>
+                <div class="bg-sky-50/80 p-4 rounded-2xl border border-sky-100/60 flex flex-col justify-between">
+                    <img src="foto katalog/Koas merchandise distro.jfif" data-base="foto katalog/Koas merchandise distro" onerror="fallbackImg(this)" alt="Kaos Distro" class="w-full h-40 object-contain mx-auto">
+                    <span class="mt-3 text-center text-[10px] bg-white text-sky-600 font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-2xs">Merch Distro</span>
+                </div>
+            </div>
+            <div class="lg:col-span-7 space-y-4 lg:pl-4">
+                <span class="inline-block bg-sky-50 border border-sky-200/70 text-sky-600 text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">04 • Kepanitiaan &amp; Brand Lokal</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-800">Event Panitia &amp; Merchandise Pack</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Butuh seragam panitia kampus, kaos angkatan, atau rilisan merchandise komunitas? Pilih <strong>Kaos Komunitas &amp; Event</strong> atau <strong>Kaos Merchandise Distro</strong> dengan harga grosir spesial mulai Rp 45.000/pcs!
+                </p>
+                <div class="bg-[#FFFDF9] p-4 rounded-2xl border border-sky-100 flex flex-wrap gap-4 items-center justify-between">
+                    <div>
+                        <span class="text-xs text-slate-500 font-medium">Harga Grosir Mulai Dari:</span>
+                        <p class="font-display font-extrabold text-2xl text-sky-600">Rp 45.000 <span class="text-xs font-sans font-semibold text-slate-400">/ pcs (Min. 12–24 pcs)</span></p>
+                    </div>
+                    <a href="https://wa.me/6283145314424?text=Halo%20Admin%20CUSTOMINSINI,%20saya%20mau%20tanya%20harga%20grosir%20kaos%20komunitas%20/%20event!" target="_blank" class="bg-slate-800 hover:bg-sky-600 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-md transition">
+                        Konsultasi Harga Partai &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Soft Pastel Footer -->
+    <footer class="bg-gradient-to-br from-rose-50 via-amber-50/50 to-violet-50 text-slate-600 pt-14 pb-8 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-rose-200/60">
+            
+            <!-- Kolom 1: Brand (5 kolom) -->
+            <div class="md:col-span-5 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-full overflow-hidden ring-2 ring-rose-200 shadow-xs shrink-0">
+                        <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-full h-full object-cover scale-110">
+                    </div>
+                    <div>
+                        <p class="font-display text-slate-800 font-extrabold text-lg leading-none">CUSTOMINSINI</p>
+                        <p class="text-[11px] text-rose-500 font-bold tracking-wider uppercase mt-1">Surakarta Custom Apparel</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed max-w-sm">
+                    Layanan pembuatan kaos kustom dan sablon berkualitas premium. Bebas desain satuan maupun grosir tanpa minimal order.
+                </p>
+                <div class="pt-1">
+                    <a href="https://wa.me/6283145314424?text=Halo%20Admin%20CUSTOMINSINI,%20saya%20mau%20tanya%20seputar%20custom%20apparel!" target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-extrabold px-4 py-2.5 rounded-full shadow-sm shadow-emerald-200 transition">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        Chat WhatsApp Admin
+                    </a>
+                </div>
+            </div>
+
+            <!-- Kolom 2: Kontak & Workshop (4 kolom) -->
+            <div class="md:col-span-4 space-y-3 text-sm">
+                <h4 class="text-slate-800 font-extrabold uppercase tracking-wider text-xs mb-3">Kontak &amp; Workshop</h4>
+                <p class="flex items-start gap-2">
+                    <span class="font-bold text-slate-700">WhatsApp:</span>
+                    <a href="https://wa.me/6283145314424?text=Halo%20Admin%20CUSTOMINSINI,%20saya%20ingin%20konsultasi%20pesanan." target="_blank" class="text-rose-500 font-bold hover:text-rose-600 underline decoration-rose-300 underline-offset-4 transition">
+                        Klik untuk Hubungi Admin (Eva)
+                    </a>
+                </p>
+                <p class="flex items-start gap-2">
+                    <span class="font-bold text-slate-700">Email:</span>
+                    <a href="mailto:custominsini@gmail.com" class="hover:text-rose-500 transition">custominsini@gmail.com</a>
+                </p>
+                <p class="leading-relaxed">
+                    <span class="font-bold text-slate-700">Workshop:</span> Jalan Sumbing, Mojosongo RT 04 RW 09 Jebres, Surakarta
+                </p>
+            </div>
+
+            <!-- Kolom 3: Navigasi Halaman (3 kolom) -->
+            <div class="md:col-span-3">
+                <h4 class="text-slate-800 font-extrabold uppercase tracking-wider text-xs mb-3">Navigasi Halaman</h4>
+                <ul class="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
+                    <li><a href="index.html" class="hover:text-rose-500 transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-rose-500 transition">About Us</a></li>
+                    <li><a href="katalog.html" class="hover:text-rose-500 transition">Katalog</a></li>
+                    <li><a href="rekomendasi.html" class="text-rose-500 font-bold">Rekomendasi</a></li>
+                    <li><a href="promo.html" class="hover:text-rose-500 transition">Promo</a></li>
+                    <li><a href="artikel.html" class="hover:text-rose-500 transition">Artikel</a></li>
+                    <li><a href="kontak.html" class="hover:text-rose-500 transition">Kontak Kami</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-slate-500">
+            Copyright &copy; 2026 Custominsini. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
+
+        function fallbackImg(img) {
+            const base = img.dataset.base;
+            const exts = ['.jpeg', '.jfif', '.jpg', '.png', '.webp'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < exts.length) {
+                img.dataset.step = step + 1;
+                img.src = base + exts[step];
+            } else {
+                img.onerror = null;
+            }
+        }
+
+        const bundles = {
+            1: [
+                { id: 2, name: "Kaos Custom Oversize", price: 75000, size: "L", color: "Putih", qty: 1 },
+                { id: 7, name: "Celana Jogger Sablon", price: 115000, size: "L", color: "Hitam", qty: 1 }
+            ],
+            2: [
+                { id: 6, name: "Hoodie Sablon Custom", price: 150000, size: "L", color: "Cream / Ivory", qty: 1 },
+                { id: 9, name: "Topi Custom Sablon DTF", price: 38000, size: "All Size", color: "Putih", qty: 1 }
+            ],
+            3: [
+                { id: 1, name: "Kaos Custom Personal", price: 65000, size: "L", color: "Putih", qty: 1 },
+                { id: 8, name: "Totebag Kanvas Sablon", price: 35000, size: "30x40 cm", color: "Cream / Ivory", qty: 1 }
+            ]
+        };
+
+        function addBundleToCart(bundleId) {
+            let cart = JSON.parse(localStorage.getItem('custominsini_cart')) || [];
+            bundles[bundleId].forEach(item => {
+                const existing = cart.find(c => c.id === item.id && c.size === item.size && c.color === item.color);
+                if (existing) {
+                    existing.qty += 1;
+                } else {
+                    cart.push({ ...item });
+                }
+            });
+            localStorage.setItem('custominsini_cart', JSON.stringify(cart));
+            window.location.href = "katalog.html";
+        }
+    </script>
+</body>
+</html>

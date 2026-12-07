@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Produk — CUSTOMINSINI Surakarta Custom Apparel</title>
+    <link rel="icon" href="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36-150x150.jpeg" sizes="32x32">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Syne"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#FFFDF9] text-slate-700 antialiased selection:bg-rose-200 selection:text-rose-900">
+
+    <!-- Soft Pastel Announcement Bar -->
+    <div class="bg-gradient-to-r from-rose-200 via-amber-100 to-violet-200 text-slate-800 text-xs py-2.5 px-4 border-b border-rose-200/60">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <p class="font-medium tracking-wide">🌷 Kode Voucher Baru: <span class="bg-white/80 text-rose-600 font-extrabold px-2 py-0.5 rounded-full">CUSTOMBARU10</span> — Diskon Rp 10.000 Tanpa Minimal Order!</p>
+            <a href="promo.html" class="text-rose-600 font-extrabold hover:text-rose-800 transition">Lihat Semua Voucher &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Glassmorphism Navbar -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full overflow-hidden ring-2 ring-rose-200 shadow-xs shrink-0">
+                        <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-full h-full object-cover scale-110 group-hover:scale-125 transition">
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-extrabold tracking-[0.22em] text-rose-500 uppercase">SURAKARTA STUDIO</span>
+                        <span class="font-display text-lg font-extrabold text-slate-800 tracking-tight leading-none">CUSTOMINSINI</span>
+                    </div>
+                </a>
+
+                <nav aria-label="Header menu" class="hidden lg:flex items-center space-x-7">
+                    <a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Home</a>
+                    <a href="about.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">About Us</a>
+                    <a href="katalog.html" class="text-sm font-bold text-rose-500">Katalog</a>
+                    <a href="rekomendasi.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Rekomendasi</a>
+                    <a href="promo.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Promo</a>
+                    <a href="artikel.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Artikel</a>
+                    <a href="kontak.html" class="text-sm font-semibold text-slate-600 hover:text-rose-500 transition">Kontak Kami</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <!-- Cart Button -->
+                    <button id="open-cart-btn" class="relative inline-flex items-center gap-2 bg-gradient-to-r from-rose-400 to-orange-400 hover:from-rose-500 hover:to-orange-500 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-2.5 rounded-full shadow-md shadow-rose-200 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                        <span>Keranjang</span>
+                        <span id="cart-badge" class="bg-white text-rose-600 font-extrabold text-[11px] w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-rose-50" aria-label="Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-rose-100 px-4 pt-2 pb-4 space-y-1">
+            <a href="index.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Home</a>
+            <a href="about.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">About Us</a>
+            <a href="katalog.html" class="block px-3 py-2 rounded-xl text-sm font-bold text-rose-500 bg-rose-50">Katalog</a>
+            <a href="rekomendasi.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Rekomendasi</a>
+            <a href="promo.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Promo</a>
+            <a href="artikel.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Artikel</a>
+            <a href="kontak.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-600">Kontak Kami</a>
+        </div>
+    </header>
+
+    <!-- Soft Pastel Page Header & Category Filter -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-rose-50 via-amber-50/70 to-violet-100/70 py-14 border-b border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <span class="inline-block bg-white/80 border border-rose-200 text-rose-500 text-xs font-extrabold uppercase tracking-[0.2em] px-4 py-1.5 rounded-full">Custom Studio Catalog</span>
+            <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-slate-800">
+                Koleksi Apparel <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-violet-500">Siap Custom</span>
+            </h1>
+            <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
+                Geser katalog ke samping untuk melihat semua 9 koleksi apparel custom kami, pilih ukuran &amp; warna favoritmu, lalu checkout otomatis via WhatsApp!
+            </p>
+
+            <!-- Filter Pills -->
+            <div id="filter-container" class="flex flex-wrap justify-center gap-2 pt-4">
+                <button data-filter="all" class="filter-btn active bg-rose-500 text-white text-xs font-extrabold px-5 py-2.5 rounded-full shadow-xs transition">Semua Produk (9)</button>
+                <button data-filter="kaos" class="filter-btn bg-white/80 hover:bg-white text-slate-600 border border-rose-200/70 text-xs font-bold px-5 py-2.5 rounded-full transition">Kaos Custom (5)</button>
+                <button data-filter="outer" class="filter-btn bg-white/80 hover:bg-white text-slate-600 border border-rose-200/70 text-xs font-bold px-5 py-2.5 rounded-full transition">Hoodie &amp; Jogger (2)</button>
+                <button data-filter="aksesoris" class="filter-btn bg-white/80 hover:bg-white text-slate-600 border border-rose-200/70 text-xs font-bold px-5 py-2.5 rounded-full transition">Totebag &amp; Topi (2)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Horizontal Product Slider -->
+    <section class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Slider Controls Bar -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mb-6">
+            <div class="flex items-center gap-2 text-xs font-bold text-slate-500">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-100 text-rose-500">⇄</span>
+                <span>Geser kartu ke kiri / kanan atau klik tombol panah untuk menjelajahi produk</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+                <button id="slide-prev" aria-label="Geser Kiri" class="w-11 h-11 rounded-full bg-white hover:bg-rose-500 text-slate-700 hover:text-white border border-rose-200 shadow-xs flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button id="slide-next" aria-label="Geser Kanan" class="w-11 h-11 rounded-full bg-white hover:bg-rose-500 text-slate-700 hover:text-white border border-rose-200 shadow-xs flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Draggable & Snap Carousel Track -->
+        <div id="product-slider" class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-6 cursor-grab active:cursor-grabbing select-none">
+            <!-- Product cards rendered by JS -->
+        </div>
+
+        <!-- Pagination Dots -->
+        <div id="slider-dots" class="flex justify-center items-center gap-2 mt-2"></div>
+    </section>
+
+    <!-- Slide-Over Cart & Checkout Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div id="cart-backdrop" class="fixed inset-0 bg-slate-900/30 backdrop-blur-xs"></div>
+        <div class="fixed right-0 top-0 h-full w-full max-w-md bg-[#FFFDF9] shadow-2xl border-l border-rose-100 flex flex-col z-10">
+            <!-- Cart Header -->
+            <div class="p-6 bg-gradient-to-r from-rose-50 to-violet-50 border-b border-rose-100 flex justify-between items-center">
+                <div>
+                    <h2 class="font-display text-xl font-extrabold text-slate-800">Keranjang Custom</h2>
+                    <p class="text-xs text-slate-500">Cek pesanan &amp; klaim voucher diskonmu</p>
+                </div>
+                <button id="close-cart-btn" class="p-2 rounded-full bg-white text-slate-600 hover:text-rose-500 shadow-xs">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <!-- Cart Body -->
+            <div class="flex-1 overflow-y-auto p-6 space-y-6">
+                <div id="cart-items-list" class="space-y-3"></div>
+
+                <!-- Voucher Box -->
+                <div class="bg-rose-50/70 p-4 rounded-2xl border border-rose-100 space-y-2">
+                    <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider">Punya Kode Voucher?</label>
+                    <div class="flex gap-2">
+                        <input id="voucher-input" type="text" placeholder="Contoh: CUSTOMBARU10" class="flex-1 bg-white border border-rose-200 rounded-xl px-3.5 py-2 text-xs font-bold uppercase focus:outline-none focus:border-rose-400">
+                        <button id="apply-voucher-btn" class="bg-slate-800 hover:bg-rose-500 text-white text-xs font-extrabold px-4 py-2 rounded-xl transition">Pakai</button>
+                    </div>
+                    <p id="voucher-msg" class="text-[11px] font-semibold text-slate-500">Kode aktif: CUSTOMBARU10, KOMUNITAS15, COUPLE10</p>
+                </div>
+
+                <!-- Customer Form -->
+                <div class="space-y-3 pt-2 border-t border-rose-100">
+                    <p class="text-xs font-extrabold text-slate-700 uppercase tracking-wider">Data Pemesan &amp; Pengiriman</p>
+                    <input id="cust-name" type="text" placeholder="Nama Lengkap Pemesan *" class="w-full bg-white border border-rose-200/80 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-rose-400">
+                    <select id="cust-delivery" class="w-full bg-white border border-rose-200/80 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-rose-400">
+                        <option value="Ambil Sendiri / COD Workshop Mojosongo Solo">Ambil Sendiri / COD Workshop Mojosongo Solo</option>
+                        <option value="Kirim Ekspedisi (J&T / JNE / SPX)">Kirim Ekspedisi (J&amp;T / JNE / SPX)</option>
+                        <option value="Kurir Instan Area Surakarta (GoSend / Grab)">Kurir Instan Area Surakarta (GoSend / Grab)</option>
+                    </select>
+                    <select id="cust-payment" class="w-full bg-white border border-rose-200/80 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-rose-400">
+                        <option value="QRIS (Dana / OVO / GoPay / ShopeePay)">QRIS (Dana / OVO / GoPay / ShopeePay)</option>
+                        <option value="Transfer Bank (BCA / BRI / Mandiri)">Transfer Bank (BCA / BRI / Mandiri)</option>
+                        <option value="Bayar Tunai di Workshop">Bayar Tunai di Workshop</option>
+                    </select>
+                    <textarea id="cust-note" rows="2" placeholder="Catatan desain (misal: sablon depan logo dada kiri, warna kaos cream...)" class="w-full bg-white border border-rose-200/80 rounded-xl px-3.5 py-2 text-xs focus:outline-none focus:border-rose-400"></textarea>
+                </div>
+            </div>
+
+            <!-- Cart Footer Summary -->
+            <div class="p-6 bg-white border-t border-rose-100 space-y-3">
+                <div class="space-y-1 text-xs">
+                    <div class="flex justify-between text-slate-500">
+                        <span>Subtotal Produk</span>
+                        <span id="cart-subtotal" class="font-bold text-slate-700">Rp 0</span>
+                    </div>
+                    <div class="flex justify-between text-emerald-600">
+                        <span>Potongan Voucher</span>
+                        <span id="cart-discount" class="font-bold">- Rp 0</span>
+                    </div>
+                    <div class="flex justify-between text-base font-extrabold text-slate-800 pt-2 border-t border-rose-100">
+                        <span>Total Estimasi</span>
+                        <span id="cart-total" class="text-rose-500">Rp 0</span>
+                    </div>
+                </div>
+                <button id="checkout-wa-btn" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-2xl shadow-md shadow-emerald-200 transition flex items-center justify-center gap-2">
+                    Checkout &amp; Kirim Desain via WhatsApp &rarr;
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Soft Pastel Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-slate-800 text-white text-xs font-bold px-5 py-3.5 rounded-2xl shadow-xl opacity-0 pointer-events-none transition duration-300">
+        Produk ditambahkan ke keranjang!
+    </div>
+
+    <!-- Soft Pastel Footer -->
+    <footer class="bg-gradient-to-br from-rose-50 via-amber-50/50 to-violet-50 text-slate-600 pt-14 pb-8 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-rose-200/60">
+            
+            <!-- Kolom 1: Brand (5 kolom) -->
+            <div class="md:col-span-5 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-full overflow-hidden ring-2 ring-rose-200 shadow-xs shrink-0">
+                        <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-full h-full object-cover scale-110">
+                    </div>
+                    <div>
+                        <p class="font-display text-slate-800 font-extrabold text-lg leading-none">CUSTOMINSINI</p>
+                        <p class="text-[11px] text-rose-500 font-bold tracking-wider uppercase mt-1">Surakarta Custom Apparel</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed max-w-sm">
+                    Layanan pembuatan kaos kustom dan sablon berkualitas premium. Bebas desain satuan maupun grosir tanpa minimal order.
+                </p>
+                <div class="pt-1">
+                    <a href="https://wa.me/6283145314424?text=Halo%20Admin%20CUSTOMINSINI,%20saya%20mau%20tanya%20seputar%20custom%20apparel!" target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-extrabold px-4 py-2.5 rounded-full shadow-sm shadow-emerald-200 transition">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        Chat WhatsApp Admin
+                    </a>
+                </div>
+            </div>
+
+            <!-- Kolom 2: Kontak & Workshop (4 kolom) -->
+            <div class="md:col-span-4 space-y-3 text-sm">
+                <h4 class="text-slate-800 font-extrabold uppercase tracking-wider text-xs mb-3">Kontak &amp; Workshop</h4>
+                <p class="flex items-start gap-2">
+                    <span class="font-bold text-slate-700">WhatsApp:</span>
+                    <a href="https://wa.me/6283145314424?text=Halo%20Admin%20CUSTOMINSINI,%20saya%20ingin%20konsultasi%20pesanan." target="_blank" class="text-rose-500 font-bold hover:text-rose-600 underline decoration-rose-300 underline-offset-4 transition">
+                        Klik untuk Hubungi Admin (Eva)
+                    </a>
+                </p>
+                <p class="flex items-start gap-2">
+                    <span class="font-bold text-slate-700">Email:</span>
+                    <a href="mailto:custominsini@gmail.com" class="hover:text-rose-500 transition">custominsini@gmail.com</a>
+                </p>
+                <p class="leading-relaxed">
+                    <span class="font-bold text-slate-700">Workshop:</span> Jalan Sumbing, Mojosongo RT 04 RW 09 Jebres, Surakarta
+                </p>
+            </div>
+
+            <!-- Kolom 3: Navigasi Halaman (3 kolom) -->
+            <div class="md:col-span-3">
+                <h4 class="text-slate-800 font-extrabold uppercase tracking-wider text-xs mb-3">Navigasi Halaman</h4>
+                <ul class="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
+                    <li><a href="index.html" class="hover:text-rose-500 transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-rose-500 transition">About Us</a></li>
+                    <li><a href="katalog.html" class="text-rose-500 font-bold">Katalog</a></li>
+                    <li><a href="rekomendasi.html" class="hover:text-rose-500 transition">Rekomendasi</a></li>
+                    <li><a href="promo.html" class="hover:text-rose-500 transition">Promo</a></li>
+                    <li><a href="artikel.html" class="hover:text-rose-500 transition">Artikel</a></li>
+                    <li><a href="kontak.html" class="hover:text-rose-500 transition">Kontak Kami</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-slate-500">
+            Copyright &copy; 2026 Custominsini. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
+
+        // Mendukung penuh format .jfif, .jpg, .jpeg, .png, dan .webp sesuai isi folder "foto katalog"
+        const products = [
+            {
+                id: 1,
+                name: "Kaos Custom Personal",
+                cat: "kaos",
+                tag: "Cotton Combed 30s • Satuan",
+                price: 65000,
+                files: ["foto katalog/kaos personal.jpg", "foto katalog/kaos personal.jpeg", "foto katalog/kaos personal.jfif", "foto katalog/kaos personal.png", "foto katalog/kaos personal.webp"],
+                bg: "bg-rose-50/70",
+                badge: "Best Seller",
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 2,
+                name: "Kaos Custom Oversize",
+                cat: "kaos",
+                tag: "Cotton Combed 24s Tebal",
+                price: 75000,
+                files: ["foto katalog/Kaos Custom Oversize.jfif", "foto katalog/Kaos Custom Oversize.jpeg", "foto katalog/Kaos Custom Oversize.jpg", "foto katalog/Kaos Custom Oversize.png", "foto katalog/Kaos Custom Oversize.webp"],
+                bg: "bg-violet-50/70",
+                badge: "Trendy Fit",
+                sizes: ["M", "L", "XL", "XXL"]
+            },
+            {
+                id: 3,
+                name: "Paket Kaos Couple (2 Pcs)",
+                cat: "kaos",
+                tag: "2 Kaos Combed 30s • Bebas Desain",
+                price: 120000,
+                files: ["foto katalog/Kaos Couple.jpg", "foto katalog/Kaos Couple.jpeg", "foto katalog/Kaos Couple.jfif", "foto katalog/Kaos Couple.png", "foto katalog/Kaos Couple.webp"],
+                bg: "bg-pink-50/70",
+                badge: "Hemat Couple",
+                sizes: ["S & M", "M & L", "L & XL", "Custom Size"]
+            },
+            {
+                id: 4,
+                name: "Kaos Komunitas & Event",
+                cat: "kaos",
+                tag: "Harga Khusus Min. 12 Pcs",
+                price: 55000,
+                files: ["foto katalog/Kaos komunitas & event.jfif", "foto katalog/Kaos komunitas & event.jpeg", "foto katalog/Kaos komunitas & event.jpg", "foto katalog/Kaos komunitas & event.png", "foto katalog/Kaos komunitas & event.webp"],
+                bg: "bg-amber-50/70",
+                badge: "Grosir Event",
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 5,
+                name: "Kaos Merchandise Distro",
+                cat: "kaos",
+                tag: "Plastisol / DTF • Min. 24 Pcs",
+                price: 45000,
+                files: ["foto katalog/Koas merchandise distro.jfif", "foto katalog/Koas merchandise distro.jpeg", "foto katalog/Koas merchandise distro.jpg", "foto katalog/Koas merchandise distro.png", "foto katalog/Koas merchandise distro.webp"],
+                bg: "bg-sky-50/70",
+                badge: "Brand Partner",
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 6,
+                name: "Hoodie Sablon Custom",
+                cat: "outer",
+                tag: "Cotton Fleece Gramasi 280",
+                price: 150000,
+                files: ["foto katalog/Hoodie custom.jpg", "foto katalog/Hoodie custom.jpeg", "foto katalog/Hoodie custom.jfif", "foto katalog/Hoodie custom.png", "foto katalog/Hoodie custom.webp"],
+                bg: "bg-violet-50/70",
+                badge: "Premium Warm",
+                sizes: ["M", "L", "XL", "XXL"]
+            },
+            {
+                id: 7,
+                name: "Celana Jogger Sablon",
+                cat: "outer",
+                tag: "Baby Terry Lembut + Rib Karet",
+                price: 115000,
+                files: ["foto katalog/Celana joger.jpg", "foto katalog/Celana joger.jpeg", "foto katalog/Celana joger.jfif", "foto katalog/Celana joger.png", "foto katalog/Celana joger.webp"],
+                bg: "bg-emerald-50/70",
+                badge: "Streetwear",
+                sizes: ["M", "L", "XL"]
+            },
+            {
+                id: 8,
+                name: "Totebag Kanvas Sablon",
+                cat: "aksesoris",
+                tag: "Kanvas Tebal + Resleting",
+                price: 35000,
+                files: ["foto katalog/Totebag custom.jpg", "foto katalog/Totebag custom.jpeg", "foto katalog/Totebag custom.jfif", "foto katalog/Totebag custom.png", "foto katalog/Totebag custom.webp"],
+                bg: "bg-amber-50/70",
+                badge: "Favorit Kampus",
+                sizes: ["30x40 cm"]
+            },
+            {
+                id: 9,
+                name: "Topi Custom Sablon DTF",
+                cat: "aksesoris",
+                tag: "Twill / Trucker • Pengait Belakang",
+                price: 38000,
+                files: ["foto katalog/Topi.jpg", "foto katalog/Topi.jpeg", "foto katalog/Topi.jfif", "foto katalog/Topi.png", "foto katalog/Topi.webp"],
+                bg: "bg-rose-50/70",
+                badge: "All Size",
+                sizes: ["All Size"]
+            }
+        ];
+
+        function tryNextImg(imgEl, productId) {
+            const prod = products.find(item => item.id === productId);
+            if (!prod) return;
+            const nextIdx = parseInt(imgEl.dataset.idx || '0', 10) + 1;
+            if (nextIdx < prod.files.length) {
+                imgEl.dataset.idx = nextIdx;
+                imgEl.src = prod.files[nextIdx];
+            } else {
+                imgEl.onerror = null;
+            }
+        }
+
+        const colors = ["Putih", "Hitam", "Cream / Ivory", "Soft Pink", "Lilac", "Navy", "Sage Green"];
+        let cart = JSON.parse(localStorage.getItem('custominsini_cart')) || [];
+        let activeDiscount = 0;
+        let activeVoucherCode = "";
+
+        const formatRp = (num) => "Rp " + num.toLocaleString("id-ID");
+        const slider = document.getElementById('product-slider');
+        const dotsContainer = document.getElementById('slider-dots');
+
+        function renderProducts(filter = "all") {
+            const filtered = filter === "all" ? products : products.filter(p => p.cat === filter);
+
+            slider.innerHTML = filtered.map(p => `
+                <div class="snap-start shrink-0 w-[85%] sm:w-[46%] lg:w-[31.5%] bg-white rounded-[2rem] p-5 border border-rose-100 hover:border-rose-300 hover:shadow-xl hover:shadow-rose-100/60 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="${p.bg} rounded-[1.5rem] p-5 mb-5 relative overflow-hidden">
+                            <span class="absolute top-3.5 left-3.5 z-10 bg-white/95 text-rose-500 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">${p.badge}</span>
+                            <img src="${p.files[0]}" data-idx="0" onerror="tryNextImg(this, ${p.id})" alt="${p.name}" draggable="false" class="w-full h-56 object-contain mx-auto group-hover:scale-105 transition duration-500">
+                        </div>
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-rose-400">${p.tag}</p>
+                        <div class="flex justify-between items-start gap-2 mt-1 mb-4">
+                            <h3 class="font-bold text-lg text-slate-800 leading-snug">${p.name}</h3>
+                            <span class="bg-rose-50 text-rose-600 font-extrabold text-sm px-3 py-1 rounded-xl shrink-0">${formatRp(p.price)}</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3 pt-3 border-t border-rose-100/70">
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Ukuran</label>
+                                <select id="size-${p.id}" class="w-full bg-[#FFFDF9] border border-rose-200/80 rounded-xl px-2.5 py-2 text-xs font-semibold text-slate-700 focus:outline-none">
+                                    ${p.sizes.map(s => `<option value="${s}">${s}</option>`).join('')}
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Warna Bahan</label>
+                                <select id="color-${p.id}" class="w-full bg-[#FFFDF9] border border-rose-200/80 rounded-xl px-2.5 py-2 text-xs font-semibold text-slate-700 focus:outline-none">
+                                    ${colors.map(c => `<option value="${c}">${c}</option>`).join('')}
+                                </select>
+                            </div>
+                        </div>
+                        <button onclick="addToCart(${p.id})" class="w-full bg-gradient-to-r from-rose-400 to-orange-400 hover:from-rose-500 hover:to-orange-500 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl shadow-sm shadow-rose-200 transition">
+                            + Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+
+            slider.scrollTo({ left: 0, behavior: 'smooth' });
+            renderDots(filtered.length);
+        }
+
+        function renderDots(count) {
+            dotsContainer.innerHTML = Array.from({ length: count }, (_, i) => `
+                <button onclick="scrollToCard(${i})" aria-label="Slide ${i + 1}" class="slider-dot h-2 rounded-full transition-all ${i === 0 ? 'w-6 bg-rose-500' : 'w-2 bg-rose-200 hover:bg-rose-300'}"></button>
+            `).join('');
+        }
+
+        function scrollToCard(index) {
+            const card = slider.children[index];
+            if (card) slider.scrollTo({ left: card.offsetLeft - slider.offsetLeft, behavior: 'smooth' });
+        }
+
+        slider.addEventListener('scroll', () => {
+            const cards = Array.from(slider.children);
+            if (!cards.length) return;
+            const cardWidth = cards[0].offsetWidth + 24;
+            const activeIndex = Math.min(cards.length - 1, Math.round(slider.scrollLeft / cardWidth));
+            document.querySelectorAll('.slider-dot').forEach((dot, idx) => {
+                dot.className = idx === activeIndex
+                    ? 'slider-dot h-2 w-6 rounded-full bg-rose-500 transition-all'
+                    : 'slider-dot h-2 w-2 rounded-full bg-rose-200 hover:bg-rose-300 transition-all';
+            });
+        });
+
+        document.getElementById('slide-prev').addEventListener('click', () => {
+            const step = slider.firstElementChild ? slider.firstElementChild.offsetWidth + 24 : 340;
+            slider.scrollBy({ left: -step, behavior: 'smooth' });
+        });
+        document.getElementById('slide-next').addEventListener('click', () => {
+            const step = slider.firstElementChild ? slider.firstElementChild.offsetWidth + 24 : 340;
+            slider.scrollBy({ left: step, behavior: 'smooth' });
+        });
+
+        let isDown = false, startX, scrollStart;
+        slider.addEventListener('mousedown', (e) => {
+            if (e.target.tagName === 'SELECT' || e.target.tagName === 'BUTTON' || e.target.tagName === 'OPTION') return;
+            isDown = true;
+            startX = e.pageX - slider.offsetLeft;
+            scrollStart = slider.scrollLeft;
+        });
+        slider.addEventListener('mouseleave', () => { isDown = false; });
+        slider.addEventListener('mouseup', () => { isDown = false; });
+        slider.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - slider.offsetLeft;
+            slider.scrollLeft = scrollStart - (x - startX) * 1.4;
+        });
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => toast.classList.add('opacity-0'), 2200);
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const size = document.getElementById(`size-${productId}`).value;
+            const color = document.getElementById(`color-${productId}`).value;
+
+            const existing = cart.find(item => item.id === productId && item.size === size && item.color === color);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id: product.id, name: product.name, price: product.price, size, color, qty: 1 });
+            }
+            saveAndRenderCart();
+            showToast(`✨ ${product.name} (${size}, ${color}) masuk keranjang!`);
+        }
+
+        function updateQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) cart.splice(index, 1);
+            saveAndRenderCart();
+        }
+
+        function saveAndRenderCart() {
+            localStorage.setItem('custominsini_cart', JSON.stringify(cart));
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cart-badge').textContent = totalQty;
+
+            const listEl = document.getElementById('cart-items-list');
+            if (cart.length === 0) {
+                listEl.innerHTML = `<div class="text-center py-8 bg-rose-50/50 rounded-2xl border border-dashed border-rose-200"><p class="text-sm font-bold text-slate-600">Keranjang masih kosong</p><p class="text-xs text-slate-400 mt-1">Yuk pilih apparel custom favoritmu!</p></div>`;
+            } else {
+                listEl.innerHTML = cart.map((item, idx) => `
+                    <div class="bg-white p-3.5 rounded-2xl border border-rose-100 flex justify-between items-center gap-3">
+                        <div>
+                            <p class="font-bold text-xs text-slate-800">${item.name}</p>
+                            <p class="text-[11px] text-slate-500">Ukuran: ${item.size} • Warna: ${item.color}</p>
+                            <p class="text-xs font-extrabold text-rose-500 mt-0.5">${formatRp(item.price * item.qty)}</p>
+                        </div>
+                        <div class="flex items-center gap-2 bg-rose-50 rounded-xl px-2 py-1">
+                            <button onclick="updateQty(${idx}, -1)" class="w-6 h-6 rounded-lg bg-white text-slate-700 font-bold text-xs shadow-2xs">-</button>
+                            <span class="text-xs font-extrabold w-4 text-center">${item.qty}</span>
+                            <button onclick="updateQty(${idx}, 1)" class="w-6 h-6 rounded-lg bg-white text-slate-700 font-bold text-xs shadow-2xs">+</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const discount = subtotal > 0 ? Math.min(activeDiscount, subtotal) : 0;
+            const total = subtotal - discount;
+
+            document.getElementById('cart-subtotal').textContent = formatRp(subtotal);
+            document.getElementById('cart-discount').textContent = "- " + formatRp(discount);
+            document.getElementById('cart-total').textContent = formatRp(total);
+        }
+
+        document.getElementById('apply-voucher-btn').addEventListener('click', () => {
+            const code = document.getElementById('voucher-input').value.trim().toUpperCase();
+            const msg = document.getElementById('voucher-msg');
+            if (code === "CUSTOMBARU10") {
+                activeDiscount = 10000;
+                activeVoucherCode = code;
+                msg.textContent = "✅ Voucher CUSTOMBARU10 aktif! Diskon Rp 10.000";
+                msg.className = "text-[11px] font-bold text-emerald-600";
+            } else if (code === "KOMUNITAS15") {
+                activeDiscount = 15000;
+                activeVoucherCode = code;
+                msg.textContent = "✅ Voucher KOMUNITAS15 aktif! Diskon Rp 15.000";
+                msg.className = "text-[11px] font-bold text-emerald-600";
+            } else if (code === "COUPLE10") {
+                activeDiscount = 10000;
+                activeVoucherCode = code;
+                msg.textContent = "✅ Voucher COUPLE10 aktif! Diskon Rp 10.000";
+                msg.className = "text-[11px] font-bold text-emerald-600";
+            } else {
+                activeDiscount = 0;
+                activeVoucherCode = "";
+                msg.textContent = "❌ Kode tidak valid. Coba: CUSTOMBARU10 / KOMUNITAS15 / COUPLE10";
+                msg.className = "text-[11px] font-bold text-rose-500";
+            }
+            saveAndRenderCart();
+        });
+
+        document.getElementById('checkout-wa-btn').addEventListener('click', () => {
+            if (cart.length === 0) {
+                alert("Keranjang belanja masih kosong! Silakan pilih produk terlebih dahulu.");
+                return;
+            }
+            const name = document.getElementById('cust-name').value.trim() || "Pelanggan Custominsini";
+            const delivery = document.getElementById('cust-delivery').value;
+            const payment = document.getElementById('cust-payment').value;
+            const note = document.getElementById('cust-note').value.trim() || "-";
+            const invoice = "INV-" + Math.floor(100000 + Math.random() * 900000);
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const discount = Math.min(activeDiscount, subtotal);
+            const total = subtotal - discount;
+
+            const itemsText = cart.map((item, i) => `${i + 1}. ${item.name} (${item.size} | ${item.color}) x${item.qty} = ${formatRp(item.price * item.qty)}`).join('%0A');
+            const message = `Halo Admin *CUSTOMINSINI*! Saya ingin melakukan pemesanan custom:%0A%0A` +
+                `*No. Invoice:* ${invoice}%0A` +
+                `*Nama Pemesan:* ${name}%0A` +
+                `*Metode Ambil/Kirim:* ${delivery}%0A` +
+                `*Pembayaran:* ${payment}%0A%0A` +
+                `*Detail Pesanan:*%0A${itemsText}%0A%0A` +
+                `Subtotal: ${formatRp(subtotal)}%0A` +
+                `Voucher (${activeVoucherCode || '-'}): -${formatRp(discount)}%0A` +
+                `*Total Estimasi:* *${formatRp(total)}*%0A` +
+                `*Catatan Desain:* ${note}%0A%0A` +
+                `Berikut saya lampirkan file/referensi desainnya ya Admin!`;
+
+            window.open(`https://wa.me/6283145314424?text=${message}`, '_blank');
+        });
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.className = "filter-btn bg-white/80 hover:bg-white text-slate-600 border border-rose-200/70 text-xs font-bold px-5 py-2.5 rounded-full transition";
+                });
+                btn.className = "filter-btn active bg-rose-500 text-white text-xs font-extrabold px-5 py-2.5 rounded-full shadow-xs transition";
+                renderProducts(btn.dataset.filter);
+            });
+        });
+
+        const drawer = document.getElementById('cart-drawer');
+        document.getElementById('open-cart-btn').addEventListener('click', () => drawer.classList.remove('hidden'));
+        document.getElementById('close-cart-btn').addEventListener('click', () => drawer.classList.add('hidden'));
+        document.getElementById('cart-backdrop').addEventListener('click', () => drawer.classList.add('hidden'));
+
+        renderProducts();
+        saveAndRenderCart();
+    </script>
+</body>
+</html>
